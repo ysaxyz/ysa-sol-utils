@@ -7,7 +7,7 @@ Small Solana tools in a single package. `cargo install` installs every binary.
 Rust 1.88 or newer.
 
 ```bash
-cargo install --git https://github.com/ysaxyz/ysa-sol-utils
+cargo install ysa-sol-utils
 ```
 
 The binaries land in `~/.cargo/bin`.
